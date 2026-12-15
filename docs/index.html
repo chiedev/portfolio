@@ -4,6 +4,14 @@
   <meta charset="utf-8">
   <title>Portfolio | Raycille Dimla</title>
   <base href="/portfolio/">
+  <script>
+    (function () {
+      var path = new URLSearchParams(window.location.search).get('p');
+      if (path) {
+        window.history.replaceState(null, '', '/portfolio' + path);
+      }
+    })();
+  </script>
 
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" type="image/x-icon" href="favicon.ico">
